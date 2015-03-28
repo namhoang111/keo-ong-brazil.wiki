@@ -1,7 +1,7 @@
 KEO ONG BRAZIL
 
 Keo Ong Brazil Và Những Điều Cần Biết
- Công dụng Keo Ong Brazil và hàm lượng flavonoids trong Keo Ong Brazil Bạn nên biết khi mua sản phẩm
+ Công dụng [Keo Ong Brazil](http://www.keoongbrazil.net/) và hàm lượng flavonoids trong Keo Ong Brazil Bạn nên biết khi mua sản phẩm
 1.Keo Ong xanh Brazil-chất kháng sinh tự nhiên
 
  Keo ong Brazil là một hỗn hợp chất nhựa dính được tổng hợp nhờ nước miếng của con Ong.
@@ -22,7 +22,7 @@ Keo Ong Xanh Brazil có xuất xứ thừ vùng cao nguyên cao 500m -1.500m ph�
 Ở vùng này có khí hậu nhiết đới và cận nhiệt đới, đây là môi trường rất thích hợp để vi khuẩn phát triển. Để tại, các loài cây ở đây sản sinh ra chất Flavonoids nhiều hơn các loại cây ở vùng có khí hậu ẩm và mát hơn.
 
 
-3.Những Thành Phần Có Trong Keo Ong Brazil Của Dlc Việt Nam
+3.Những Thành Phần Có Trong [keo ong](http://www.keoongbrazil.net/) Brazil Của Dlc Việt Nam
  +Organic Acids: Diệt Khuẩn và Kháng Viêm
  +Flavonoids: Thành phần chính của keo Ong, chất chống oxi hóa cho mô và tế bào, chống viêm và anti-histamine. Ngoài ra Flavonoids còn tăng cường khả năng tái tạo collagen và làm trẻ lại các mô trong cơ thể.
  +Diterpen: Là Thành phần hiệu quả nhất trong việc ngăn chặn vi khuẩn.
@@ -44,5 +44,5 @@ Theo tiến sỹ Havsteen của đại học Cornell, Vitamin P trong keo ong c�
 Xếp hạng về chất lượng của Flavonoid trong Keo Ong của Đại học Y CHLB Đức - Keo Ong Brazil của DLC có chứa lượng Flavonoid lên đến hơn 28mg/ml so với các loại Keo Ong khác được phân phối ở Việt Nam
 
 
-+++ Hàm lượng Flavonoids cùng tìm hiểu tại bài: Keo Ong Xanh Brazil Chất Lượng Nhất
++++ Hàm lượng Flavonoids cùng tìm hiểu tại bài: [Keo Ong Xanh Brazil](http://www.keoongbrazil.net/) Chất Lượng Nhất
 Nguồn được trích từ: dlc việt nam 
